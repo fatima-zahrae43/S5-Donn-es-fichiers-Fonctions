@@ -5,7 +5,8 @@
  * Récupère la liste des derniers articles depuis le fichier JSON
  * @return array Liste des articles sous forme de tableaux associatifs
  */
-function get_derniers_articles() {
+function get_derniers_articles()
+ {
     $fichier = __DIR__ . '/data/articles.json';
     if (!file_exists($fichier)) {
         return [];
