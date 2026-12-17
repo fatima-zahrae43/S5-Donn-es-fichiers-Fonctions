@@ -1,0 +1,20 @@
+[  
+{
+   "img":"https://images.pexels.com/photos/8693694/pexels-photo-8693694.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "titre":"Sport",
+   "link":"#",
+   "description":"Partagez votre passion pour le sport et pratiquez vos activités préférées."
+},
+{
+   "img":"https://images.pexels.com/photos/8590962/pexels-photo-8590962.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "titre":"Musique",
+   "link":"../musique.html",
+   "description":" Découvrez la musique, partagez vos goûts et trouvez des passionnés."
+},
+{
+   "img":"https://images.pexels.com/photos/7915390/pexels-photo-7915390.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "titre":"Jeux vidéo",
+    "link":"#",
+   "description":"  Partagez votre passion du gaming et découvrez d'autres joueurs."
+}
+]

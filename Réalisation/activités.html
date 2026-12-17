@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités - HobbyBuddy</title>
+    <link rel="stylesheet" href="css/activités.css">
+     <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    
+         <h2 class="logo">
+            <i class="fa-solid fa-people-group"></i>
+            Hobby<span>Buddy</span>
+        </h2>
+
+       <nav>
+            <a href="php/index.php">Accueil</a>
+            <a href="activités.html">Activités</a>
+            <a href="#temoignages">Témoignages</a>
+        </nav>
+
+        <div class="boutons-header">
+            <a href="#">Se connecter</a>
+            <a href="#">S'inscrire</a>
+        </div> 
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+
+        <p class="subtitle">Communauté de loisirs</p>
+
+        <h1>
+            Explorez vos passions
+            <span>avec HobbyBuddy</span>
+        </h1>
+
+        <p class="description">
+            Découvrez de nouvelles activités, explorez différents loisirs
+            et trouvez des personnes qui partagent vos centres d'intérêt.
+        </p>
+
+    
+    </div>
+</section>
+
+
+
+<!-- MENU DES CATEGORIES -->
+<section class="categories" id="activites">
+
+
+  <div class="filter-menu">
+    <a href="hobbybuddy-detail.html" class="filter active">Toutes</a>
+    <a href="sport.html" class="filter">Sport</a>
+    <a href="musique.html" class="filter">Musique</a>
+    <a href="jeux-video.html" class="filter">Jeux vidéo</a>
+</div>
+
+
+    <!-- ACTIVITES -->
+    <div class="activities-grid">
+
+        <article class="activity-card" data-category="sport">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600"
+                 alt="Basketball">
+            <div class="card-content">
+                <span class="category-tag">Sport</span>
+                <h3>Basketball</h3>
+                <p>Découvrez le basketball et jouez en équipe.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="musique">
+            <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600"
+                 alt="Piano">
+            <div class="card-content">
+                <span class="category-tag">Musique</span>
+                <h3>Piano</h3>
+                <p>Apprenez à jouer du piano et explorez la musique.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="sport">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600"
+                 alt="Football">
+            <div class="card-content">
+                <span class="category-tag">Sport</span>
+                <h3>Football</h3>
+                <p>Participez à des matchs et développez votre esprit d'équipe.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="jeux">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                 alt="Jeux vidéo">
+            <div class="card-content">
+                <span class="category-tag">Jeux vidéo</span>
+                <h3>FIFA</h3>
+                <p>Partagez votre passion pour les jeux de football.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="sport">
+            <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=600"
+     alt="Volleyball">
+            <div class="card-content">
+                <span class="category-tag">Sport</span>
+                <h3>Volleyball</h3>
+                <p>Découvrez le volley et jouez en équipe.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="musique">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600"
+                 alt="Guitare">
+            <div class="card-content">
+                <span class="category-tag">Musique</span>
+                <h3>Guitare</h3>
+                <p>Apprenez les bases de la guitare et jouez vos morceaux préférés.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="photo">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=600"
+                 alt="Photographie">
+            <div class="card-content">
+                <span class="category-tag">Photographie</span>
+                <h3>Photographie</h3>
+                <p>Apprenez à capturer les plus beaux moments.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+        <article class="activity-card" data-category="voyage">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+                 alt="Randonnée">
+            <div class="card-content">
+                <span class="category-tag">Voyage</span>
+                <h3>Randonnée</h3>
+                <p>Explorez la nature et découvrez de nouveaux paysages.</p>
+                <a href="#" class="discover">Découvrir →</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+
+        <h2 class="logo">
+            Hobby<span>Buddy</span>
+        </h2>
+
+        <p>© 2026 HobbyBuddy. Tous droits réservés.</p>
+
+    </footer>
+
+
+</body>
+</html>
+

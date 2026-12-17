@@ -1,0 +1,261 @@
+/* Style général */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #292929;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 5%;
+}
+
+.logo {
+    color: #321b2b;
+    font-size: 24px;
+}
+
+.logo i {
+    color: #800020;
+    margin-right: 7px;
+}
+
+.logo span {
+    color: #800020;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #39313a;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #800020;
+}
+
+.boutons-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.boutons-header a {
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.boutons-header a:first-child {
+    border: 1px solid #800020;
+    color: #800020;
+}
+
+.boutons-header a:last-child {
+    background-color: #800020;
+    color: white;
+}
+
+/* Première section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 5% 75px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-label {
+    color: #800020;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 23px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+    color: #321b2b;
+}
+
+.hero-text h1 span {
+    color: #800020;
+}
+
+.hero-text p:not(.hero-label) {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #514b55;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+/* Section hobbies */
+.activites {
+    padding: 45px 5% 75px;
+}
+
+.activites h2 {
+    text-align: center;
+    color: #800020;
+    font-size: 27px;
+    margin-bottom: 38px;
+}
+
+
+.cartes {
+    display: flex;
+    gap: 25px;
+}
+
+.carte {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+    
+}
+
+.carte img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.carte-contenu {
+    padding: 20px;
+}
+
+.carte h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #321b2b;
+}
+
+.carte p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555555;
+}
+
+/* Comment ça marche */
+.comment-ca-marche {
+    padding: 45px 5% 80px;
+}
+
+.comment-ca-marche h2 {
+    text-align: center;
+    color: #800020;
+    font-size: 27px;
+    margin-bottom: 40px;
+}
+
+.etapes {
+    display: flex;
+    gap: 25px;
+    
+}
+
+.etape {
+    flex: 1;
+    padding: 20px;
+    border-left: 3px solid #800020;
+}
+
+.etape h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.etape p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+/* Section inscription */
+.inscription {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 22px;
+    padding: 45px 5% 80px;
+}
+
+
+.inscription h2 {
+    color: #800020;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.inscription p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.inscription strong {
+    color: #800020;
+}
+
+.inscription a {
+    display: inline-block;
+    background-color: #800020;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+}
+
+.inscription a i {
+    margin-left: 9px;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5%;
+}
+
+footer .logo {
+    font-size: 24px;
+}
+
+footer p {
+    color: #666666;
+    font-size: 14px;
+}
